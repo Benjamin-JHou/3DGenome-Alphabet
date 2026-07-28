@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the manuscript and this repository."
+title: "AD-3DGenome-Alphabet: Interpretable Deep Learning for 3D Genome Architecture at Alzheimer's Disease Risk Loci"
+authors:
+  - family-names: Zhou
+    given-names: Junyu
+  - family-names: Li
+    given-names: Hui
+  - family-names: Li
+    given-names: Yanmin
+  - family-names: Hu
+    given-names: Tongxiao
+version: "1.0.0"
+date-released: "2026-07-28"
+license: MIT
+repository-code: "https://github.com/Benjamin-JHou/3DGenome-Alphabet"
+keywords:
+  - Alzheimer's disease
+  - 3D genome
+  - AlphaGenome
+  - GWAS
+  - topologically associating domains
+  - chromatin loops
+  - deep learning
+preferred-citation:
+  type: article
+  title: "Interpretable Deep Learning Identifies Candidate TAD Boundary Perturbations and Enhancer-Promoter Loop Variation at Alzheimer's Disease Risk Loci"
+  authors:
+    - family-names: Zhou
+      given-names: Junyu
+    - family-names: Li
+      given-names: Hui
+    - family-names: Li
+      given-names: Yanmin
+    - family-names: Hu
+      given-names: Tongxiao
+  journal: "AI Chem."
+  year: 2026
